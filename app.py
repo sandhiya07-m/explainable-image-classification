@@ -37,6 +37,7 @@ class CustomCNN(nn.Module):
             nn.Flatten(),
             nn.Linear(128 * 4 * 4, 256),
             nn.ReLU(),
+            nn.Dropout(0.5),
             nn.Linear(256, 10)
         )
 
